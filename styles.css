@@ -636,3 +636,8 @@ footer p {
     scroll-behavior: auto;
   }
 }
+
+.data-description {
+  font-size: 28px;
+  line-height: 1.3;
+}
